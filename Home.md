@@ -1,5 +1,11 @@
-Welcome to the Matrix_Rain wiki!
+**# Jar of Awesome**
 
-Matrix Rain is based on Processing. It's an attempt. I came really close but school got in the way and never had time to finish this. 
+Jar of Awesome is an idea inspired by the Tim Ferriss podcast. The goal of the app is to inspire you with your own story. The idea is that you would fill a jar with slips of paper, writing one every time something awesome happens. So when you are feeling down and needing a boost, you can pick one up at random.
 
-![](https://raw.githubusercontent.com/mutdmour/Matrix_Rain/master/Screen%20Shot%202016-06-22%20at%207.55.24%20PM.png)
+![](https://raw.githubusercontent.com/mutdmour/jarofawesome/master/screenshots/Screenshot_20160622-132116.png)
+![](https://raw.githubusercontent.com/mutdmour/jarofawesome/master/screenshots/Screenshot_20160622-130519.png)
+![](https://raw.githubusercontent.com/mutdmour/jarofawesome/master/screenshots/Screenshot_20160622-130920.png)
+![](https://raw.githubusercontent.com/mutdmour/jarofawesome/master/screenshots/Screenshot_20160622-130927.png)
+![](https://raw.githubusercontent.com/mutdmour/jarofawesome/master/screenshots/Screenshot_20160622-131120.png)
+![](https://raw.githubusercontent.com/mutdmour/jarofawesome/master/screenshots/Screenshot_20160622-131218.png)
+![](https://raw.githubusercontent.com/mutdmour/jarofawesome/master/screenshots/Screenshot_20160622-131322.png)
